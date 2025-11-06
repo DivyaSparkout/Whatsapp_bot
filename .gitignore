@@ -1,0 +1,5 @@
+.env
+logs
+threads_db
+bot-env
+__pycache__
